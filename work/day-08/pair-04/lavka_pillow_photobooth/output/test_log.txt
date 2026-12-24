@@ -1,0 +1,11 @@
+test_crop_has_requested_size (test_photobooth.PhotoBoothTests.test_crop_has_requested_size) ... ok
+test_date_option_changes_footer (test_photobooth.PhotoBoothTests.test_date_option_changes_footer) ... ok
+test_missing_source_raises_error (test_photobooth.PhotoBoothTests.test_missing_source_raises_error) ... ok
+test_no_crop_adds_white_fields (test_photobooth.PhotoBoothTests.test_no_crop_adds_white_fields) ... ok
+test_strip_is_saved_and_has_three_frames (test_photobooth.PhotoBoothTests.test_strip_is_saved_and_has_three_frames) ... ok
+test_three_variations_are_created (test_photobooth.PhotoBoothTests.test_three_variations_are_created) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.224s
+
+OK
